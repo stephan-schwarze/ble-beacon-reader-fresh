@@ -9,6 +9,8 @@ import {
   SafeAreaView,
   ScrollView,
 } from 'react-native';
+import { NavigationProps, Settings } from '../types';
+import { StorageService } from '../services/StorageService';
 import { isValidUUID, formatUUID } from '../utils/uuidUtils';
 
 const SettingsScreen: React.FC<NavigationProps> = ({ navigation }) => {
